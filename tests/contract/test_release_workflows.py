@@ -299,7 +299,7 @@ def test_the_pages_build_job_uses_only_actions_that_need_no_pages_access() -> No
 
     assert [item["uses"] for item in steps if "uses" in item] == [
         "actions/checkout@v6",
-        "actions/upload-pages-artifact@v3",
+        "actions/upload-pages-artifact@v5",
     ]
 
 
