@@ -9,7 +9,7 @@
 # because `--frozen` consumes an existing lock without proving freshness.
 FROM python:3.9.19-slim-bookworm@sha256:69e712dbe4c4a166527cbf69374533125cfb6ee93a5e39031a0191c741d386d7
 
-COPY --from=ghcr.io/astral-sh/uv:0.11.18 /uv /uvx /bin/
+COPY --from=ghcr.io/astral-sh/uv:0.13.4 /uv /uvx /bin/
 
 # git: nuPlan is installed from a commit URL. build-essential: a few of the
 # geospatial dependencies compile a small extension on 3.9.

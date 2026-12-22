@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools==80.9.0", "wheel==0.45.1"]
+requires = ["setuptools==80.9.0", "wheel==0.47.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -67,7 +67,7 @@ dev = [
     "ruff>=0.11,<1",
     "types-pyyaml>=6.0,<7",
     "setuptools==80.9.0",
-    "wheel==0.45.1",
+    "wheel==0.47.0",
 ]
 
 [tool.mutmut]
@@ -155,7 +155,7 @@ aebrisk = ["configs/*/*.yaml"]
 "aebrisk.report" = ["templates/*.j2"]
 
 [tool.uv]
-required-version = ">=0.11.18,<0.12"
+required-version = ">=0.13.4,<0.14"
 default-groups = ["dev"]
 # The project runs in its pinned Linux container only. Resolving for Linux
 # alone keeps the lock honest about that and makes a host sync refuse.
