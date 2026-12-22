@@ -31,7 +31,7 @@ future reader can confirm which concrete image an x86-64 build resolved to.
 
 | Input | Pin | Why |
 | --- | --- | --- |
-| uv | `ghcr.io/astral-sh/uv:0.11.18`, copied into the image | Same uv series as P1 and P2; uv 0.12 changed lock behaviour mid-portfolio |
+| uv | `ghcr.io/astral-sh/uv:0.13.4`, copied into the image | Was 0.11.18, the series P1 and P2 used. Updated on 2026-12-22 because the older bundled CA store trusts a root whose intermediate keys are compromised (GHSA-hq85-5cpj-mr62) |
 | Python | `3.9.19` from the base image, `UV_PYTHON_DOWNLOADS=never` | nuPlan at the pinned commit is a 3.9 codebase; the interpreter must be the image's, never one uv fetches |
 | Project dependencies | `uv.lock`, installed with `uv sync --frozen` | A drifted lock fails the build instead of resolving something else |
 | nuPlan devkit | git commit `e9241677997dd86bfc0bcd44817ab04fe631405b` | A branch or tag can move; a commit cannot |
